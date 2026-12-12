@@ -195,8 +195,8 @@
             },
             {
                 id: 'grades',
-                title: 'Grades Check',
-                description: 'ระบบจัดการ ตรวจสอบ และติดตามผลการเรียนของหลักสูตร',
+                title: 'GRACE',
+                description: 'ระบบทบทวนเกรดและแสดงผลการศึกษา (Grade Review and Academic Curriculum Evaluation)',
                 url: 'https://anuwatpe.github.io/cph-grades/',
                 icon: 'graduation-cap',
                 color: 'text-emerald-600',
@@ -261,7 +261,7 @@
                             </div>
                         </div>
                         <h3 class="text-xl font-semibold text-gray-900 mb-2">${page.title}</h3>
-                        <p class="text-sm text-gray-500 leading-relaxed font-light line-clamp-2">
+                        <p class="text-sm text-gray-500 leading-relaxed font-light ${page.id === 'grades' ? '' : 'line-clamp-2'}">
                             ${page.description}
                         </p>
                     </a>
